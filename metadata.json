@@ -1,0 +1,8 @@
+{
+  "name": "Venturers - Impactful Volunteering in Egypt",
+  "description": "A social-impact platform connecting purpose-driven travelers with verified volunteer projects across Egypt, fostering community growth and sustainable tourism.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
